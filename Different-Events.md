@@ -1,4 +1,4 @@
-## Different types of events for Koth.
+Different types of events for Koth.
 ### Capture
 Capture mode is the classic Koth Mode. One player dominates the area. If they hold the zone until the timer ends, they win.
 
