@@ -10,6 +10,12 @@ Today, MimiKoth aims to provide a modern and highly customizable KOTH experience
 # Overview
 MimiKoth is a modern King of the Hill plugin for Paper servers. It provides configurable KOTH arenas, multiple event types, rewards, scoreboards, BossBars, holograms, scheduler support, player statistics, a points shop, DiscordSRV announcements, and flexible storage.
 
+# Compatible Versions
+Supported target:
+
+- Paper 1.20 - 1.26.x
+(For now it is only for paper, support for other software will be added soon)
+
 # Features
 - Designed exclusively for Paper servers.
 - Supports Paper 1.20.x through the latest supported versions.
