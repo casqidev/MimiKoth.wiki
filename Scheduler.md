@@ -1,4 +1,3 @@
-## Scheduler
 The scheduler is configured in `scheduler.yml`.
 You can configure how many koths will start on those days, in addition to setting it to start on certain days at certain times.
 
