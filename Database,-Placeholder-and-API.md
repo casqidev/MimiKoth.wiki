@@ -31,41 +31,47 @@ Internal placeholders currently include:
 - `%top3_points%`
 - `%my_points%`
 
-## Developer API
+# Developer API
+MimiKoth provides a public API designed for developers who want to integrate their plugins with MimiKoth.
+The API allows access to KOTH data, player statistics, active events, and event listeners without interacting with MimiKoth's internal implementation.
 
-MimiKoth exposes a simple public API through:
+## Getting Started
+Access the API through:
 
 ```java
 MimiKothAPI api = MimiKothAPI.get();
 ```
 
-Example:
-
+## Methods
 ```java
-Koth koth = MimiKothAPI.get().getKoth("spawn");
+MimiKothAPI.get().getKoth("spawn");
+MimiKothAPI.get().getAllKoths();
+MimiKothAPI.get().getActiveKoths();
 MimiKothAPI.get().startKoth("spawn");
-int points = MimiKothAPI.get().getPlayerPoints(player);
+MimiKothAPI.get().stopKoth("spawn");
+MimiKothAPI.get().getPlayerPoints(player);
 ```
 
-## API Events
+## Events
+- KothStartEvent
+- KothEndEvent
+- KothCancelEvent
+- KothCaptureStartEvent
+- KothCaptureStopEvent
+- KothCaptureCompleteEvent
+- KothKingChangeEvent
+- KothPointsGainEvent
+- KothRewardGiveEvent
 
-Available events:
-
-- `KothStartEvent`
-- `KothEndEvent`
-- `KothCancelEvent`
-- `KothCaptureStartEvent`
-- `KothCaptureStopEvent`
-- `KothCaptureCompleteEvent`
-- `KothKingChangeEvent`
-- `KothPointsGainEvent`
-- `KothRewardGiveEvent`
-
-Example:
-
+## Example Listener
 ```java
 @EventHandler
 public void onKothStart(KothStartEvent event) {
-    // Example
+
+    String kothName = event.getKoth().getName();
+
+    Bukkit.broadcastMessage(
+        "KOTH Started: " + kothName
+    );
 }
 ```
