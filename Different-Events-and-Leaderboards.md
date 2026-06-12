@@ -21,7 +21,6 @@ points-event:
   interval-seconds: 30
   points-per-interval: 1
   kill-points: 2
-  top-winners: 3
 ```
 
 ### King
@@ -36,6 +35,7 @@ king-event:
   points-per-interval: 1
   kill-points: 2
   target-points: 25
+  transfer-points-on-kill: true
 ```
 
 # Leaderboards Holograms
