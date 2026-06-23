@@ -78,6 +78,8 @@ MimiKoth includes PlaceholderAPI support for KOTH information, player statistics
 %remaining_time%
 %remaining_seconds%
 
+%mimikoth_next_koth_<koth>_remaining%
+
 %elapsed_seconds%
 
 %duration%
